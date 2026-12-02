@@ -161,7 +161,7 @@ public class Player : MonoBehaviour
         if (hpBar != null)
             hpBar.fillAmount = currentHealth / maxHealth;
 
-        Debug.Log($"<color=gray>{name} took {amount} damage, {currentHealth} HP left</color>");
+        Debug.Log($"{name} took {amount} damage, {currentHealth} HP left");
 
         if (currentHealth <= 0f)
             Die();
@@ -177,7 +177,7 @@ public class Player : MonoBehaviour
         isDead = true;
 
 
-        Debug.Log($"<color=green>{name} died</color>");
+        Debug.Log($"{name} died");
     }
 
 
